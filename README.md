@@ -1,10 +1,36 @@
+<div align="center">
+
 # ⚡ OVD-AUTOMATION v4.0
+
 ### Autonomous End-to-End ETL, Low-RAM OOXML Engine & Cloud Sync Suite
 **Sistema Autónomo de Extracción, Depuración, Geocodificación y Sincronización Cloud con Google Drive & Looker Studio**
 
+<p>
+  <a href="https://github.com/Try2Fun">
+    <img src="https://img.shields.io/badge/AUTHOR-TRY2FUN-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Author Try2Fun" />
+  </a>
+  <img src="https://img.shields.io/badge/NODE.JS-12%20--%2024-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 12-24" />
+  <img src="https://img.shields.io/badge/LAUNCHERS-C%23%20.NET%204.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# .NET 4.0" />
+  <img src="https://img.shields.io/badge/LICENSE-MIT-22c55e?style=for-the-badge" alt="MIT License" />
+  <br />
+  <img src="https://img.shields.io/badge/RAM%20ENGINE-~40%20MB%20OOXML-dc2626?style=for-the-badge" alt="Low RAM OOXML Engine" />
+  <img src="https://img.shields.io/badge/CLOUD-GOOGLE%20DRIVE%20%2B%20LOOKER%20STUDIO-f59e0b?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive + Looker Studio" />
+  <img src="https://img.shields.io/badge/PLATFORM-WIN%207--11%20(x86%20%7C%20x64)-64748b?style=for-the-badge" alt="Windows 7-11 x86 x64" />
+</p>
+
 > *"Un solo clic para transformar horas de depuración manual en Excel en un flujo ETL autónomo, seguro y capaz de correr hasta en PCs de oficina de 2 GB de RAM con Windows 8."*
 
-[📖 ¿Para qué sirve?](#-para-qué-sirve-y-qué-problema-resuelve) • [⚙️ ¿Cómo funciona?](#%EF%B8%8F-cómo-funciona-la-cadena-etl-autónoma) • [🧠 Ingeniería Clave](#-ingeniería-clave-y-optimizaciones) • [🏢 Impacto Operativo](#-por-qué-esto-transforma-la-operación) • [📊 Dashboard en Terminal](#-dashboard-interactivo-en-terminal) • [🚀 Inicio Rápido](#-inicio-rápido) • [📂 Arquitectura](#-arquitectura-del-proyecto)
+<p>
+  <a href="#-para-qué-sirve-y-qué-problema-resuelve">📖 ¿Para qué sirve?</a> •
+  <a href="#%EF%B8%8F-cómo-funciona-la-cadena-etl-autónoma">⚙️ ¿Cómo funciona?</a> •
+  <a href="#-ingeniería-clave-y-optimizaciones">🧠 Ingeniería Clave</a> •
+  <a href="#-por-qué-esto-transforma-la-operación">🏢 Impacto Operativo</a> •
+  <a href="#-dashboard-interactivo-en-terminal">📊 Dashboard en Terminal</a> •
+  <a href="#-inicio-rápido">🚀 Inicio Rápido</a> •
+  <a href="#-arquitectura-del-proyecto">📂 Arquitectura</a>
+</p>
+
+</div>
 
 ---
 
