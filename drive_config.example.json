@@ -1,0 +1,46 @@
+{
+  "webAppUrl": "https://script.google.com/macros/s/TU_DEPLOYMENT_ID/exec",
+  "minAllowedId": 40000,
+  "bases": {
+    "parroquias": {
+      "name": "BASE DE DATOS PARROQUIAS",
+      "id": "YOUR_SPREADSHEET_ID_PARROQUIAS",
+      "dbSheet": "DBPARROQUIA",
+      "detSheet": "DETENIDOS"
+    },
+    "dashboard1": {
+      "name": "BASE DE DATOS DASHBOARD (1)",
+      "id": "YOUR_SPREADSHEET_ID_DASHBOARD_1",
+      "dbSheet": "DATABASE",
+      "detSheet": "DETENIDOS"
+    },
+    "dashboard2": {
+      "name": "BASE DE DATOS DASHBOARD (2)",
+      "id": "YOUR_SPREADSHEET_ID_DASHBOARD_2",
+      "dbSheet": "DATABASE",
+      "detSheet": "DETENIDOS"
+    },
+    "detenidos1": {
+      "name": "BASE DE DATOS DETENIDOS (1)",
+      "id": "YOUR_SPREADSHEET_ID_DETENIDOS_1",
+      "dbSheet": null,
+      "detSheet": "DETENIDOS"
+    },
+    "detenidos2": {
+      "name": "BASE DE DATOS DETENIDOS (2)",
+      "id": "YOUR_SPREADSHEET_ID_DETENIDOS_2",
+      "dbSheet": null,
+      "detSheet": "DETENIDOS"
+    },
+    "actividadesCompilada": {
+      "name": "BD ACTIVIDADES COMPILADA",
+      "id": "YOUR_SPREADSHEET_ID_ACTIVIDADES_COMPILADA",
+      "sheet": "BD_ACTIVIDADES"
+    },
+    "actividadesRespuestas": {
+      "name": "ACTIVIDADES DE PREVENCIÓN EJECUTADAS (respuestas)",
+      "id": "YOUR_SPREADSHEET_ID_ACTIVIDADES_RESPUESTAS",
+      "sheet": "Respuestas de formulario 1"
+    }
+  }
+}

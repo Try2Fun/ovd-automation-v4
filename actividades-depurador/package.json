@@ -1,0 +1,31 @@
+{
+  "name": "fusionador-ovd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/app.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg . --output dist/FusionadorOVD.exe"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "iconv-lite": "^0.7.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.24.0",
+    "rcedit": "^5.0.2"
+  },
+  "bin": "build/app.js",
+  "pkg": {
+    "assets": [],
+    "targets": [
+      "node22-win-x64"
+    ],
+    "outputPath": "dist"
+  }
+}

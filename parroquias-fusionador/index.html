@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Fusionador OVD v3.0 - Observatorio Venezolano de Drogas</title>
+<style>
+body{font-family:Segoe UI,Arial;background:#0f172a;color:#e2e8f0;margin:0;display:flex;justify-content:center}
+main{width:760px;padding:30px}h1{margin:0 0 4px}p.s{color:#94a3b8;margin-top:0}
+#drop{border:2px dashed #475569;border-radius:12px;padding:36px;text-align:center;cursor:pointer;background:#1e293b}
+#drop.over{border-color:#38bdf8;background:#0c4a6e}
+.chips{display:flex;gap:10px;margin:16px 0}.chip{flex:1;padding:10px;border-radius:8px;background:#1e293b;text-align:center;border:1px solid #334155}
+.chip.ok{border-color:#22c55e;color:#86efac}
+.row{display:flex;gap:14px;margin:10px 0}label{flex:1;font-size:13px;color:#94a3b8}input{width:100%;padding:8px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;box-sizing:border-box}
+button{background:#0ea5e9;color:#fff;border:0;border-radius:8px;padding:12px 22px;font-size:16px;cursor:pointer;margin-right:8px}button:disabled{background:#334155;cursor:not-allowed}
+pre{background:#020617;padding:14px;border-radius:8px;white-space:pre-wrap;font-size:13px;max-height:320px;overflow:auto}
+.err{color:#fca5a5}a{color:#38bdf8}
+.badge{font-size:13px;background:linear-gradient(135deg, #0284c7, #2563eb);color:#fff;padding:3px 10px;border-radius:9999px;vertical-align:middle;margin-left:8px;font-weight:600;display:inline-block}
+</style>
+<main><h1>Fusionador OVD <span class="badge">Versión 3.0</span></h1>
+<p class="s">Sistema de Fusión, Purificación y Control de Calidad del Observatorio Venezolano de Drogas.</p>
+<div id="drop">Arrastra aquí los 3 archivos .xls<br>o haz clic para seleccionarlos<input id="inp" type="file" multiple accept=".xls,.xlsx,.txt,.csv" hidden></div>
+<div class="chips"><div class="chip" id="c-incautaciones">Incautaciones</div><div class="chip" id="c-sustancias">Sustancias</div><div class="chip" id="c-detenidos">Detenidos</div></div>
+<div class="row"><label>Último Id ya cargado en la base (solo se agregan Id mayores)<input id="lastId" type="number"></label>
+<label>Último Numero_Correlativo de DETENIDOS<input id="corr" type="number"></label></div>
+<button id="go" disabled>Fusionar y limpiar</button><button id="open" style="background:#334155">Abrir carpeta de salida</button>
+<pre id="out" hidden></pre></main>
+<script>
+const files={};const $=id=>document.getElementById(id);
+fetch('/state').then(r=>r.json()).then(s=>{$('lastId').value=s.lastId;$('corr').value=s.lastCorrelativo});
+function kind(h){return h.includes('INCA_SUS_ID')?'sustancias':h.includes('INCA_DETE_CODIGO')?'detenidos':(h.includes('INCA_MODALIDAD')||h.includes('EST_DESCRIPCION'))?'incautaciones':null}
+async function add(list){for(const f of list){const buf=await f.arrayBuffer();const head=new TextDecoder('latin1').decode(buf.slice(0,600));const k=kind(head.split(/\r?\n/)[0].split('\t').map(x=>x.trim()));
+ if(!k){alert('No reconozco: '+f.name);continue}files[k]={name:f.name,buf};$('c-'+k).classList.add('ok');$('c-'+k).textContent='✔ '+f.name.slice(0,34)}
+ $('go').disabled=!(files.incautaciones&&files.sustancias&&files.detenidos)}
+const d=$('drop');d.onclick=()=>$('inp').click();$('inp').onchange=e=>add(e.target.files);
+d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');
+d.ondrop=e=>{e.preventDefault();d.classList.remove('over');add(e.dataTransfer.files)};
+function b64(buf){let s='';const u=new Uint8Array(buf);for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)}
+$('go').onclick=async()=>{$('go').disabled=true;const o=$('out');o.hidden=false;o.className='';o.textContent='Procesando...';
+ const body={lastId:$('lastId').value,corr:$('corr').value,files:Object.values(files).map(f=>({name:f.name,b64:b64(f.buf)}))};
+ const r=await(await fetch('/process',{method:'POST',body:JSON.stringify(body)})).json();$('go').disabled=false;
+ if(!r.ok){o.className='err';o.textContent='ERROR: '+r.error;return}
+ o.innerHTML='';const t=document.createElement('div');t.innerHTML='<b>Listo.</b> <a href="/download/'+encodeURIComponent(r.file)+'">Descargar '+r.file+'</a><br>Guardado en: '+r.folder+'<br><br>';o.appendChild(t);o.appendChild(document.createTextNode(r.notes.join('\n')+'\n\nPara el próximo mes: último Id = '+r.lastId+', último correlativo = '+r.nextCorr));
+ $('lastId').value=r.lastId;$('corr').value=r.nextCorr};
+$('open').onclick=()=>fetch('/open-folder',{method:'POST'});
+</script></html>
+

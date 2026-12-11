@@ -1,0 +1,28 @@
+# Dependencias y compilados
+node_modules/
+build/
+dist/
+motor/
+*.exe
+*.lnk
+*.tmp
+
+# Datos sensibles, credenciales y configuración privada
+.env
+drive_config.json
+dict.json
+state.json
+synced_drive_state.json
+synced_act_state.json
+
+# Bases de datos, reportes y salidas operacionales
+*.xlsx
+*.xls
+*.csv
+Reportes/
+Salida/
+todo el drive/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

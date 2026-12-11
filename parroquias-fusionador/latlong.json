@@ -1,0 +1,164 @@
+[
+ {
+  "Estado": "Amazonas",
+  "Latitud_E": "3.5°",
+  "Longitud_E": "-66°",
+  "Ubicacion": "Venezuela,Amazonas"
+ },
+ {
+  "Estado": "Anzoategui",
+  "Latitud_E": "8.95°",
+  "Longitud_E": "-64.25°",
+  "Ubicacion": "Venezuela,Anzoátegui"
+ },
+ {
+  "Estado": "Apure",
+  "Latitud_E": "7.133333°",
+  "Longitud_E": "-69°",
+  "Ubicacion": "Venezuela,Apure"
+ },
+ {
+  "Estado": "Aragua",
+  "Latitud_E": "9.95°",
+  "Longitud_E": "-67.05°",
+  "Ubicacion": "Venezuela,Aragua"
+ },
+ {
+  "Estado": "Barinas",
+  "Latitud_E": "8.133333°",
+  "Longitud_E": "-69.416667°",
+  "Ubicacion": "Venezuela,Barinas"
+ },
+ {
+  "Estado": "Bolivar",
+  "Latitud_E": "5.95°",
+  "Longitud_E": "-63.333333°",
+  "Ubicacion": "Venezuela,Bolívar"
+ },
+ {
+  "Estado": "Carabobo",
+  "Latitud_E": "10.183333°",
+  "Longitud_E": "-67.966667°",
+  "Ubicacion": "Venezuela,Carabobo"
+ },
+ {
+  "Estado": "Cojedes",
+  "Latitud_E": "9.35°",
+  "Longitud_E": "-68.316667°",
+  "Ubicacion": "Venezuela,Cojedes"
+ },
+ {
+  "Estado": "Delta Amacuro",
+  "Latitud_E": "8.7°",
+  "Longitud_E": "-61.15°",
+  "Ubicacion": "Venezuela,Delta Amacuro"
+ },
+ {
+  "Estado": "Dependencia Federal",
+  "Latitud_E": 0,
+  "Longitud_E": 0,
+  "Ubicacion": 0
+ },
+ {
+  "Estado": "Distrito Capital",
+  "Latitud_E": "10.473056°",
+  "Longitud_E": "-66.995556°",
+  "Ubicacion": "Venezuela,Distrito Capital"
+ },
+ {
+  "Estado": "Falcon",
+  "Latitud_E": "11.406667°",
+  "Longitud_E": "-69.677778°",
+  "Ubicacion": "Venezuela,Falcón"
+ },
+ {
+  "Estado": "Guarico",
+  "Latitud_E": "8.7°",
+  "Longitud_E": "-66.6°",
+  "Ubicacion": "Venezuela,Guárico"
+ },
+ {
+  "Estado": "La Guaira",
+  "Latitud_E": "10.566667°",
+  "Longitud_E": "-66.866667°",
+  "Ubicacion": "Venezuela,La Guaira"
+ },
+ {
+  "Estado": "Lara",
+  "Latitud_E": "10.07°",
+  "Longitud_E": "-69.86°",
+  "Ubicacion": "Venezuela,Lara"
+ },
+ {
+  "Estado": "Mar Territorial",
+  "Latitud_E": "0.00°",
+  "Longitud_E": "-0.00°",
+  "Ubicacion": "Venezuela,Sin Informacion"
+ },
+ {
+  "Estado": "Merida",
+  "Latitud_E": "8.516667°",
+  "Longitud_E": "-71.266667°",
+  "Ubicacion": "Venezuela,Mérida"
+ },
+ {
+  "Estado": "Miranda",
+  "Latitud_E": "10.25°",
+  "Longitud_E": "-66.416667°",
+  "Ubicacion": "Venezuela,Miranda"
+ },
+ {
+  "Estado": "Monagas",
+  "Latitud_E": "9.416667°",
+  "Longitud_E": "-63.066667°",
+  "Ubicacion": "Venezuela,Monagas"
+ },
+ {
+  "Estado": "Nueva Esparta",
+  "Latitud_E": "11°",
+  "Longitud_E": "-64°",
+  "Ubicacion": "Venezuela,Nueva Esparta"
+ },
+ {
+  "Estado": "Portuguesa",
+  "Latitud_E": "9.1°",
+  "Longitud_E": "-69.266667°",
+  "Ubicacion": "Venezuela,Portuguesa"
+ },
+ {
+  "Estado": "Sin Informacion",
+  "Latitud_E": "0.00°",
+  "Longitud_E": "-0.00°",
+  "Ubicacion": "Venezuela,Sin Informacion"
+ },
+ {
+  "Estado": "Sucre",
+  "Latitud_E": "10.55°",
+  "Longitud_E": "-63.2°",
+  "Ubicacion": "Venezuela,Sucre"
+ },
+ {
+  "Estado": "Tachira",
+  "Latitud_E": "7.833333°",
+  "Longitud_E": "-72.083333°",
+  "Ubicacion": "Venezuela,Táchira"
+ },
+ {
+  "Estado": "Trujillo",
+  "Latitud_E": "9.416667°",
+  "Longitud_E": "-70.5°",
+  "Ubicacion": "Venezuela,Trujillo"
+ },
+ {
+  "Estado": "Yaracuy",
+  "Latitud_E": "10.3°",
+  "Longitud_E": "-68.7°",
+  "Ubicacion": "Venezuela,Yaracuy"
+ },
+ {
+  "Estado": "Zulia",
+  "Latitud_E": "9.833333°",
+  "Longitud_E": "-72.25°",
+  "Ubicacion": "Venezuela,Zulia"
+ }
+]
